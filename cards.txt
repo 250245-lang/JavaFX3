@@ -1,0 +1,5 @@
+What is the parent class of all classes in Java?|java.lang.Object
+Which keyword is used to inherit a class?|extends
+What is the default value of a boolean variable?|false
+Which interface must be implemented to allow an object to be sorted?|Comparable
+Which keyword makes a variable immutable?|final
